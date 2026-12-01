@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= device-width, initial-scale=1.0">
+    <title>Supply Elevator</title> <!--Use this to name the tags on a site-->
+
+    <!--Fonts below-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+
+<body>
+    <header> <!--Top Header Section-->
+        <img src="images/hero_img.svg" alt="" width="500" height="600"> <!--Image Tag. No end tag.-->
+        <h1>- Supply Elevator - <!----></h1> <!--Heading 1. Biggest size-->
+        <p>"What comes up must come down...this machine makes it easy to do both!"</p> <!--P for regular writing-->
+
+        <nav> <!--Navigation Tag. Include links-->
+            
+            <ul> <!--Unordered List. List with dots and use for template-->
+                <li><a href="#S1">WHAT IS IT?</a></li>          <!--List Items in any List-->
+                <li><a href="#S2">WHO'S IT FOR?</a></li>           <!--"a" is an Anchor to send to sections of the page (Jump Links).Use # to link to internal anchors -->
+                <li><a href="#S3">FUNCTION</a></li>
+                <li><a href="#S4">REMIX</a></li>
+                <li><a href="#S5">CREATION</a></li>
+                <li><a href="https://github.com/"> Github</a></li>           
+            </ul> 
+            <ol></ol> <!--Ordered List. Generated Numbers-->
+        </nav>
+    </header>
+    <hr>
+
+
+
+    <!-- MAIN SECTION -->
+    <main> <!--Main Body. Contains 5 sections as stated below-->
+        <section id="S1"> <!--Section 1-->  <!--Utilizes ATTRIBUTE id.-->
+
+            <div class="s_header">
+                <img src="images/h2_icon.svg" alt="">
+                <h2>What Is It?</h2>
+            </div>
+
+            <p>
+            The Supply Elevator consists of several interconnected components: an elevator platform, guide rails, up/down buttons, and a robust pulley system.
+            Utilizing these components and code sent from an Arduino UNO, the Supply Elevator’s primary function is to bring cargo and users up and down lengthy vertical distances in a much shorter period of time than what is achievable by stairs or ladders.
+            While its small size and generic appearance might deceive you of its capability, the simplicity of the machine is what makes it practical and reliable.
+            </p>
+
+        </section>
+
+
+
+        <section id="S2"> <!--Section 2-->
+            <div class="s_header">
+            <img src="images/h2_icon.svg" alt="">
+            <h2> Who Is it For?</h2>
+            </div>
+
+
+            
+            <p>
+            Meet Justin, a mid 40s fire-lookout currently stationed on a tall  lookout tower atop Black Mountain, California. 
+            Ever since his first shift during his 20s, he 's been applying for this job every summer because of the tranquility he feels when tasked with searching the horizon for potential fires.
+            Beyond looking for fires, there are various tasks during the day which require him to take his eyes away from the skies and take the stairs down the tower.
+            One of these tasks requires him to carry multiple supplies such as food, water, or firewood back up the stairs to the top of the tower.
+            While he can’t carry all of the supplies in one go, he can manage the load by taking multiple trips up and down the stairs in smaller groups.
+            The unfortunate consequence of doing the task this way is that it takes him a long time to finish and it puts strain onto his stiffening back and knees.
+            </p>
+            <p>
+            To answer the troubles of Justin, the Supply Elevator provides a simple and convenient solution for both his health and time. He can place his supplies onto the elevator platform, press a button, and let the machine quickly deliver his supplies to the top of the tower without him needing to strain his body!
+            In addition, it’s important to note the Supply Elevator is not limited to carrying supplies. Justin can utilize the Supply Elevator as just an elevator if stairs become an obstacle for him in the future.
+            </p>
+
+            <!-- IMAGE IN SECTIONS -->
+            
+                    <img src="images/persona.svg" alt="">
+            <div class="s_header">
+                    <img src="images/caption_icon.svg" alt="">
+                    <h5><i>This is Justin! We want to help him out so he can keep doing what he loves.</i></h5>
+            </div>
+        </section>
+
+
+
+        <section id="S3"> <!--Section 3-->
+        <div class="s_header">
+            <img src="images/h2_icon.svg" alt="">
+            <h2>How It Works</h2>
+        </div>
+
+
+            <div class="work_left_whole">
+                <div class="work_left_text">
+                    <h3>-Button Press Standby-</h3>
+                        <p>
+                        The Supply Machine first waits for the user to press either the button situated at the bottom of the elevator or at the top.
+                        If the elevator platform is currently at the bottom, pressing any of the buttons will raise it to the top and vice versa if the platform is at the top.
+                        Pressing either button to move the platform is a feature to make sure the elevator can be accessed at both the top and bottom of the elevator.
+                        </p>  
+                </div>
+                    <img  class="comic"  src="images/comic_1.svg" alt="">
+            </div>
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="work_right_whole">
+            <div class="work_right_text">
+
+                <h3>-In Motion-</h3>
+                    <p>
+                            Once the user presses a button, a small sound effect plays and the elevator moves either up or down following the guide rails to move in a straight line.
+                            While the machine is moving, the button input detections are temporarily disabled to prevent accidental directional change. 
+                    </p>
+            </div>
+                    <img src="images/comic_2.svg" alt="">
+    </div>
+
+
+
+
+
+            <div class="work_left_whole">
+                <div class="work_left_text">
+
+                    <h3>-Arrival-</h3>
+                    <p>
+                     On arrival of either the top or bottom, the elevator platform stops and a melodic tune plays (this tune slightly changes based on whether the elevator has reached the top or bottom). 
+                     The disabled button inputs are re-enabled and the machine returns to a standby state.
+                    </p>
+                </div>
+                    <img src="images/comic_3.svg" alt="">
+            </div>
+            <!-- IMAGE IN SECTIONS -->
+            
+        </section>
+
+
+
+        <section id="S4"> <!--Section 4-->
+        <div class="s_header">
+            <img src="images/h2_icon.svg" alt="">
+            <h2>The Remix</h2>
+        </div>
+        
+        <div class="work_left_whole">
+            
+            <div class="work_left_text">
+                    <h3>-Key Board Instrument-</h3>
+                        <p>
+                                The piezo utilized in creating melodic tones in this keyboard project was incorporated into the Supply Elevator. 
+                                It was used to provide proper audio  feedback to the user when they would press a button or when the elevator would reach its destination, which notified the user that the button could be pressed again.
+                        </p>
+            </div>
+            <div class="work_left_text">
+                    <h3>-Zoetrope-</h3>
+                            <p>
+                                The H-bridge component in this project provided an easy way to reverse the polarity of a DC-Motor allowing it to spin both clockwise/counter-clockwise.
+                                This functionality was crucial in developing the Supply Elevator as at its bare fundamentals, the pulley system holding the elevator platform would only be able to go one direction, up or down, if rotation was limited to only clockwise or counter-clockwise.
+                            </p>
+
+            </div>
+        </div>
+            <img src="images/remix.svg" alt="">
+
+        <div class="s_header">
+                    <img src="images/caption_icon.svg" alt="">
+                    <h5><i>The "A" and "B" Arduino Projects helped a ton when creating our Supply Elevator!</i></h5>
+            </div>
+
+
+
+
+        <div class="work_left_text">
+            <h3>-Additional Help-</h3>
+        </div>
+            <ol>
+                <li><strong>AUTODESK INSTRUCTABLES (drmpf) </strong>- Timers and Delays</li>
+                    <ul>
+                        <li>
+                            Instead of using the delay function to time things, drmpf introduced the much flexible concept of timers based on the millis function.
+                            In short, millis tracked how long the Arduino had been turned on in milliseconds (hence the name), therefore, by creating a variable-let's say curr_time- that stored the instance of time you'd want to trigger a timer you could subtract curr_time from millis to get an actual timer rising from 0.
+                        </li>
+
+                    </ul>
+
+
+                <li><strong>SCIENCE BUDDIES</strong> - Lesson 17. DC Motor Control with an H-Bridge and Arduino</li>
+                    <ul>
+                        <li>
+                            While the project 10 of the Arduino book was used as a basis for this project, further understanding was reinforced by Science Buddies' helpful H-Bridge tutorial.
+                        </li>
+                    </ul>
+            </ol>
+
+
+
+        </section>
+
+
+
+        <section id="S5"> <!--Section 5-->
+        <div class="s_header">
+            <img src="images/h2_icon.svg" alt="">
+            <h2>How It Was Created</h2>
+        </div>
+
+            <h3>General Process</h3>
+            <p>
+                While me and my partner–Leo– came up with a couple of different concepts, we quickly settled on developing the Supply Elevator as it would be relatively simple to approach for our first Arduino project.
+                From this idea, we quickly scrapped together a persona/scenario, semi-accurate blueprint, a cardboard prototype, working code, and an Illustrator file with the fire watchtower vectors within a week.
+                We had to work at breakneck speeds as our booking time for the Digital Fabrication lab at ECUAD was only a couple days away.
+            </p>
+            <p>
+                After laser cutting, we spent a day putting the many pieces of the fire watchtower together using hot glue and spent another day wiring all the components.
+                After all was said and done, the code had to be tested to ensure the speed and time it took the elevator from the top to bottom were well calibrated and to make sure all parts of the code were running smoothly.
+                While we encountered a couple of hiccups along the way, in the end we managed to create something wholly our own.
+            </p>
+
+             <!-- <div class="work_left_whole"> -->
+                
+                <div class="work_left_text">
+                    <h3>-Pains-</h3>
+                    
+                        <ul>
+                            <li>
+                                <strong>Remeasuring</strong>-  Since we didn't put a lot of holes/marking to note where laser cut pieces would fit, we spent a long time trying to figure out where/how to place certain components.
+                            </li>
+                            <li>
+                                <strong>DC-Motor vs. Gearmotor</strong>-  When we tested the elevator with a standard DC-Motor, it pulled the elevator platform upwards but it had no features to stop the weight of the elevator from unwinding the motor.
+                                To counteract this, we borrowed a Gearmotor which had little gears attached to the motor that kept the motor stationary when stopped.
+                            </li>
+                            
+                        </ul>
+                </div>
+
+                <div class="work_left_text">
+                <h3>-Gains-</h3>
+                    <ul>
+                        <li>
+                            <strong>We Got it Done</strong>- For our first Arduino project, it was just the right amount of scope creep that challenged us to develop our skills without completely overwhelming us.
+                            I personally overscope all the time so to have a teammate, peers, and teachers to reel in a concept not only helped me understand my own limits but also kept me away from disappointment when an overscoped project didn’t come to fruition. 
+
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+
+                <!-- IMAGE IN SECTIONS -->
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Page created by Roy Chung. Device made in collaboration with Leo.
+        </p>
+        <p>INTD-216, Emily Carr University, Fall 2026.</p>
+        <p>Hand coded utilizing HTML and CSS</p>
+        <p><a href="">GitHub Source</a></p>
+    </footer>
+
+    
+</body>
+</html>
+
+
+
+
+
+
+
+

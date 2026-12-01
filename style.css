@@ -1,0 +1,199 @@
+/* Gernal Page */
+body{
+    background: #F6F1E7;
+    color: #1F1B16;
+    font-family: "Libre Caslon Text", serif;
+    font-size: 18px;
+    line-height: 26px;
+
+}
+
+
+h1{
+    font-size: 40px;
+    line-height: 48px;
+    margin: 0 0 8px 0;
+
+
+}
+
+h2{
+    font-size: 40px;
+    line-height: 48px;
+    margin: 0 0 16px 8px;
+}
+h3{
+    line-height: 32px;
+    
+}
+
+
+h5{
+    color: #5F597B;
+}
+
+p{
+    margin: 16px 0 32px 0;
+    
+}
+
+a{
+    color: #F6F1E7;
+    text-decoration: none;
+}
+
+hr{
+  border-top: 3px dotted #5F597B;
+}
+/* MAIN COLUMN */
+
+header h1,
+header p,
+footer,
+main{
+    max-width: 720px;   /* max-width adjust for smaller screens */
+    margin-right:auto; /* This will centre the element */
+    margin-left:auto;
+}
+
+
+
+
+
+
+
+
+
+/* HEADER */
+
+
+header img{
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto 32px auto;
+    
+}
+
+header p{
+    display: flex;
+    justify-content: center;
+    color: #5F597B;
+    
+}
+header h1{
+    display: flex;
+    justify-content: center;
+}
+
+
+/* NAV */
+nav{
+    padding-bottom: 64px;
+    padding-top: 0;
+    
+}
+
+
+
+nav ul{
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 8px 16px;
+list-style: none;
+margin: 0;
+padding: 0;
+
+
+}
+
+nav li{
+border: 2px solid #5F597B ;
+border-radius: 3px;
+padding: 5px 5px 5px 5px;
+background-color: #E16767;
+
+
+}
+
+li{
+    padding-top: 16px;
+}
+
+/* SECTIONS */
+section{
+    padding-top: 16px;
+    
+}
+
+
+
+/* CLASSES and IDS */
+.s_header{
+    display: flex;
+    align-items: center;
+    
+}
+
+.s_header h2,
+.s_header h5{
+    margin: 16px;
+}
+
+
+/* How it Works section */
+
+.work_left_text{
+    display: flex;
+    flex-wrap: wrap;
+   
+    /* border: 1px solid #1F1B16; */
+    justify-content: center;
+}
+.work_left_whole{
+    display: flex;
+}
+
+.work_right_whole p,
+.work_left_whole p{
+padding: 0 0 64px 0;
+}
+
+.work_right_text{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.work_right_whole{
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.work_right_text h3,
+.work_left_text h3{
+    border-radius: 3px;
+    padding: 5px 10px 5px 10px;
+    background-color: #E16767;
+    color: #F6F1E7;
+}
+
+
+/* FOOTER */
+
+footer{
+    margin-top: 64px;
+    padding: 32px 0 32px 0;
+    border-top: 1px solid #5F597B;
+    font-size: 14px;
+    line-height: 20px;
+    
+
+}
+
+footer p{
+    margin: 0px;
+    font-size: 12px;
+}
